@@ -1,0 +1,34 @@
+*,
+::before,
+::after {
+    font-family: "Inter", sans-serif;
+    box-sizing: border-box;
+    border-width: 0;
+    border-style: solid; 
+    border-color: #e5e7eb;
+    padding: 0;
+    margin: 0;
+}
+
+:root{
+
+    color-scheme: light dark;
+
+    /* Color: light */
+    --body-color-light: white;
+    --text-color-light: black;
+    --contact-container-light: white;
+    --text-input-color-light: gray;
+
+    /* Color: dark */
+    --body-color-dark: rgb(21,21,21);
+    --text-color-dark: white;
+    --contact-container-dark: #151721;
+    --text-input-color-dark: rgb(209, 209, 209);
+
+    /* Color */
+    --body-color: light-dark(var(--body-color-light),var(--body-color-dark));
+    --text-color: light-dark(var(--text-color-light), var(--text-color-dark));
+    --contact-container: light-dark(var(--contact-container-light),var(--contact-container-dark));
+    --text-input-color: light-dark(var(--text-input-color-light), var(--text-input-color-dark));
+}

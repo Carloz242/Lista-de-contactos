@@ -1,0 +1,252 @@
+body{
+    background-color: var(--body-color);
+}
+
+h1{
+    font-size: 1.6rem;
+    text-align: center;
+    margin-top: 3svh;
+}
+
+#contact-container{
+    display: flex;
+    flex-direction: column;
+    margin: 3svh auto;
+    width: 80svw;
+    height: 80svh;
+}
+
+#contact-input-container{
+    display: flex;
+    flex-direction: column;
+    padding: 2svh;
+    border: 2px solid black;
+    border-radius: 8px;
+    margin-bottom: 5svh;
+    max-height: 44svh;
+    overflow: auto;
+    background-color: var(--contact-container);
+}
+
+#text-input-mistake{
+    font-size: 0.8rem;
+    padding-bottom: 1svh;
+    color: rgb(255, 27, 27);
+    font-weight: bold;
+}
+
+input::placeholder, input:focus, input:not(focus){
+    padding-left: 2px;
+}
+
+input::placeholder{
+    color: var(--text-input-color);
+}
+
+#input-name, #input-number{
+    height: 5svh;
+    width: 100%;
+    margin: 1.5svh 0;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+#contact-btn{
+    height: 6svh;
+    margin-top: 15px;
+    background-color: rgb(190, 23, 190);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#contact-btn:hover{
+    background-color: rgb(167, 18, 167);
+}
+
+#contact-list-container{
+    padding: 15px;
+    border: 2px solid black;
+    border-radius: 8px;
+    max-height: 100%;
+    overflow: auto;
+    background-color: var(--contact-container);
+}
+
+#contact-list li{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    height: 5svh;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.contact-list-input{
+    flex-grow: 1;
+    height: 100%;
+    width: 70%;
+}
+
+.name-list-input, .number-list-input{
+    width: 47.5%;
+    height: 100%;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.edit-list-btn, .delete-list-btn{
+    height: 100%;
+    background-color: rgb(187, 187, 187);
+    color: black;
+    max-width: 4svw;
+    border-radius: 5px;
+    padding: 0 8px;
+    cursor: pointer;
+    flex-grow: 1;
+}
+
+.edit-list-btn{
+    background-color: rgb(22, 93, 208);
+    color: white;
+}
+
+.edit-list-btn:hover{
+    background-color: rgb(18, 70, 153);;
+}
+
+.delete-list-btn{
+    background-color: red;
+    color: white;
+}
+
+.delete-list-btn:hover {
+    background-color: rgb(204, 9, 9);
+}
+
+/* Tablets */
+
+@media (min-width: 768px){
+
+    h1{
+        font-size: 2.5rem;
+    }
+
+    .name-list-input, .number-list-input{
+        width: 49%;
+    }
+
+    #contact-list li{
+        height: 6svh;
+    }
+}
+
+/* Laptops */
+
+@media (min-width: 1024px){
+
+    .edit-list-btn, .delete-list-btn{
+        width: 1.8svw;
+    }
+
+    #contact-btn{
+        font-size: 1.2rem;
+        height: 6svh;
+        margin: auto 0;
+    }
+
+    #contact-list li{
+        height: 6.5svh;
+    }
+
+    #input-name, #input-number{
+        height: 6svh;
+    }
+
+    #contact-input-container{
+        height: 41svh;
+        padding: 5px auto;
+    }
+
+    input::placeholder, input:focus, input:not(focus), input{
+        font-size: 1.2rem;
+    }
+
+    #text-input-mistake{
+        font-size: 0.9rem;
+    }
+}
+
+/* Escritorio */
+
+@media (min-width: 1444px){
+
+    h1{
+        font-size: 3rem;
+    }
+
+    h4{
+        font-size: 1.3rem;
+    }
+
+    #contact-input-container{
+        height: 45svh;
+    }
+
+    .name-list-input, .number-list-input{
+        width: 49.5%;
+    }
+
+    #contact-btn{
+        margin: 0.8svh 0;
+        font-size: 1.5rem;
+        height: 6.5svh;
+    }
+
+    .edit-list-btn, .delete-list-btn{
+        width: 2svw;
+        margin: 0 3px;
+    }
+
+    #text-input-mistake{
+        font-size: 1rem;
+    }
+
+    input::placeholder, input:focus, input:not(focus), input{
+        font-size: 1.2rem;
+    }
+
+}
+
+/* Altura */
+
+@media (max-height: 500px){
+
+    h1{
+        font-size: 1.5rem;
+    }
+
+    h4{
+        font-size: 0.8rem;
+    }
+
+    #contact-input-container{
+        overflow: auto;
+        padding: 3svh;
+    }
+
+    #input-name, #input-number{
+        margin: 1.5svh 0;
+    }
+
+    #contact-btn{
+        margin: 2svh 0;
+        font-size: 0.6rem;
+    }
+
+    #text-input-mistake{
+        font-size: 0.6rem;
+    }
+
+    
+}

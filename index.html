@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <title>Lista de contactos</title>
+</head>
+<body>
+
+    <h1>Lista de Contactos</h1>
+
+    <main id="contact-container">
+
+    <form action="">
+        <div id="contact-input-container">
+
+            <div id="name-input-container">
+                <h4>Nombre</h4>
+                <input type="text" placeholder="Carlos Odreman" id="input-name">
+            </div>
+
+            <div id="text-input-mistake">
+                <p>Tiene que tener nombre y apellido.</p>
+                <p>Ambos comienzan con mayúsculas.</p>
+            </div>
+
+            <div id="number-input-container">
+                <h4>Número</h4>
+                <input type="text" placeholder="04143786632" id="input-number">
+            </div>
+
+            <button id="contact-btn">CREAR</button>
+        </div>
+    </form>
+
+    <div id="contact-list-container">
+        <ul id="contact-list">
+            <li>
+                <div class="contact-list-input">
+                <input type="text" value="Carlos Odreman" class="name-list-input">
+                <input type="text" value="04143786632" class="number-list-input">
+                </div>
+
+                <div class="contact-list-btns">
+                    <ion-icon name="create-outline" class="edit-list-btn"></ion-icon>
+                    <ion-icon name="close-outline" class="delete-list-btn"></ion-icon>
+                </div>
+            </li>
+
+             <li>
+                <div class="contact-list-input">
+                <input type="text" value="Jesús Balmori" class="name-list-input">
+                <input type="text" value="041234423423" class="number-list-input">
+                </div>
+
+                <div class="contact-list-btns">
+                    <ion-icon name="create-outline" class="edit-list-btn"></ion-icon>
+                    <ion-icon name="close-outline" class="delete-list-btn"></ion-icon>
+                </div>
+            </li>
+
+              <li>
+                <div class="contact-list-input">
+                <input type="text" value="Victor Calvo" class="name-list-input">
+                <input type="text" value="04123444433" class="number-list-input">
+                </div>
+
+                <div class="contact-list-btn">
+                    <ion-icon name="create-outline" class="edit-list-btn"></ion-icon>
+                    <ion-icon name="close-outline" class="delete-list-btn"></ion-icon>
+                </div>
+            </li>
+            <li>
+                <div class="contact-list-input">
+                <input type="text" value="Victor Calvo" class="name-list-input">
+                <input type="text" value="04123444433" class="number-list-input">
+                </div>
+
+                <div class="contact-list-btn">
+                    <ion-icon name="create-outline" class="edit-list-btn"></ion-icon>
+                    <ion-icon name="close-outline" class="delete-list-btn"></ion-icon>
+                </div>
+            </li>
+            <li>
+                <div class="contact-list-input">
+                <input type="text" value="Victor Calvo" class="name-list-input">
+                <input type="text" value="04123444433" class="number-list-input">
+                </div>
+
+                <div class="contact-list-btn">
+                    <ion-icon name="create-outline" class="edit-list-btn"></ion-icon>
+                    <ion-icon name="close-outline" class="delete-list-btn"></ion-icon>
+                </div>
+            </li>
+            <li>
+                <div class="contact-list-input">
+                <input type="text" value="Victor Calvo" class="name-list-input">
+                <input type="text" value="04123444433" class="number-list-input">
+                </div>
+
+                <div class="contact-list-btn">
+                    <ion-icon name="create-outline" class="edit-list-btn"></ion-icon>
+                    <ion-icon name="close-outline" class="delete-list-btn"></ion-icon>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+</main>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
